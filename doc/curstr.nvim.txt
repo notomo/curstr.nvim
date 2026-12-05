@@ -71,6 +71,9 @@ ACTION SOURCES                                    *curstr.nvim-ACTION-SOURCES*
 `togglable/word`                                *curstr-source-togglable/word*
   uses a word matched with words option
 
+`url`                                                      *curstr-source-url*
+  uses a url
+
 `vim/autoload_function`                  *curstr-source-vim/autoload_function*
   searches a vim autoload function
 
@@ -163,6 +166,9 @@ ACTIONS                                                  *curstr.nvim-ACTIONS*
 `togglable/word` actions                  *curstr-action-group-togglable/word*
 - append
 - toggle
+
+`url` actions                                        *curstr-action-group-url*
+- open
 
 ==============================================================================
 EXAMPLES                                                *curstr.nvim-EXAMPLES*
